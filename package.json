@@ -1,0 +1,13 @@
+{
+  "name": "tools4genz-ats",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ATS Resume Score and Job Description Keyword Matcher for Tools4Genz",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
